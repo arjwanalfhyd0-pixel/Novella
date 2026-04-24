@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" id="htmlTag" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكتب | مكتبة Novella</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-wrap"><h1 class="logo">Novella</h1></div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="E.html" id="nav-home">الرئيسية</a></li>
+            <li><a href="K.html" id="nav-books" class="active">الكتب</a></li>
+            <li><a href="T.html" id="nav-cat">التصنيفات</a></li>
+            <li><a href="M.html" id="nav-about">من نحن</a></li>
+            <li><a href="W.html" id="nav-contact">تواصل معنا</a></li>
+            <li><a href="S.html" id="nav-login">تسجيل الدخول</a></li>
+        </ul>
+    </nav>
+    <div class="top-buttons">
+        <button id="darkbtn" onclick="darkMode()">☀️</button>
+        <button id="langbtn" onclick="toggleLang()">🌐 AR</button>
+        <button onclick="goToCart()">🛒</button>
+    </div>
+</header>
+
+<section class="books-section">
+    <div class="books-container">
+        <div class="sidebar">
+            <h3 id="cat-head">التصنيفات</h3>
+            <ul class="category-list">
+                <li><button class="category-btn active" onclick="filterBooks('all')" id="cat-all">جميع الكتب</button></li>
+                <li><button class="category-btn" onclick="filterBooks('romance')" id="cat-rom">روايات ثقافية</button></li>
+                <li><button class="category-btn" onclick="filterBooks('mystery')" id="cat-mys">روايات غموض</button></li>
+                <li><button class="category-btn" onclick="filterBooks('fantasy')" id="cat-fan">روايات خيال</button></li>
+                <li><button class="category-btn" onclick="filterBooks('self-help')" id="cat-self">تطوير ذات</button></li>
+            </ul>
+        </div>
+
+        <div class="books-content">
+            <h2 id="books-head">الكتب المميزة</h2>
+            <div class="books-grid" id="booksGrid">
+                <div class="book-card" id="book1" data-category="romance">
+                    <div class="book-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsWuh5OHOmyFtGV-gHQzfzBmpnhMmAUrDsVQ&s"></div>
+                    <h3 class="book-name" data-ar="قلب الليل" data-en="Heart of the Night">قلب الليل</h3>
+                    <div class="book-footer">
+                        <span class="book-price">45 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('قلب الليل', 45)">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="book-card" id="book2" data-category="mystery">
+                    <div class="book-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiPu8a5myr-B5eOM6i0N85gvp23BOHaZvZiQ&s"></div>
+                    <h3 class="book-name" data-ar="الغموض المظلم" data-en="Dark Mystery">الغموض المظلم</h3>
+                    <div class="book-footer">
+                        <span class="book-price">50 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('الغموض المظلم', 50)">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="book-card" id="book3" data-category="fantasy">
+                    <div class="book-image"><img src="https://m.media-amazon.com/images/I/81IKKcw5F+L._UF1000,1000_QL80_.jpg"></div>
+                    <h3 class="book-name" data-ar="مملكة الأحلام" data-en="Kingdom of Dreams">مملكة الأحلام</h3>
+                    <div class="book-footer">
+                        <span class="book-price">55 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('مملكة الأحلام', 55)">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="book-card" id="book4" data-category="romance">
+                    <div class="book-image"><img src="https://www.jarir.com/cdn-cgi/image/fit=contain,width=380,height=380,quality=100,metadata=none/https://ak-asset.jarir.com/akeneo-prod/asset/m1images/j/r/jrb2073291.jpg"></div>
+                    <h3 class="book-name" data-ar="نبضات القلب" data-en="Heartbeats">نبضات القلب</h3>
+                    <div class="book-footer">
+                        <span class="book-price">48 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('نبضات القلب', 48)">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="book-card" id="book5" data-category="mystery">
+                    <div class="book-image"><img src="https://www.jarir.com/cdn-cgi/image/fit=contain,width=380,height=380,quality=100,metadata=none/https://ak-asset.jarir.com/akeneo-prod/asset/m1/delta/jbb4140na075.jpg"></div>
+                    <h3 class="book-name" data-ar="سر الجزيرة المفقودة" data-en="Lost Island Secret">سر الجزيرة المفقودة</h3>
+                    <div class="book-footer">
+                        <span class="book-price">52 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('سر الجزيرة المفقودة', 52)">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="book-card" id="book6" data-category="self-help">
+                    <div class="book-image"><img src="https://cdn.samawy.com/book/1005229/display/851b7d92454b4ae7b6f56017143a868a.jpg"></div>
+                    <h3 class="book-name" data-ar="طريق النجاح" data-en="Road to Success">طريق النجاح</h3>
+                    <div class="book-footer">
+                        <span class="book-price">40 ر.س</span>
+                        <button class="add-btn" onclick="addToCart('طريق النجاح', 40)">أضف للسلة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer-text">©️ جميع الحقوق محفوظة - Novella 2026</footer>
+
+<script src="script2.js"></script>
+</body>
+</html>

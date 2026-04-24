@@ -1,0 +1,57 @@
+let currentLang = localStorage.getItem('novellaLang') || 'ar';
+let isDark = localStorage.getItem('novellaDark') === 'true';
+
+const translations = {
+    ar: {
+        home: "الرئيسية", books: "الكتب", categories: "التصنيفات", about: "من نحن", contact: "تواصل معنا", login: "تسجيل الدخول",
+        category_title: "التصنيفات", all_books: "جميع الكتب", cultural: "روايات ثقافية", mystery: "روايات غموض",
+        fantasy: "روايات خيال", selfhelp: "تطوير ذات", book_night: "📖 قلب الليل", book_pulse: "📖 نبضات قلب",
+        book_dark: "🔍 الغموض المظلم", book_island: "🔍 سر الجزيرة المفقودة", book_dreams: "✨ مملكة الأحلام",
+        book_success: "📘 طريق النجاح", footer_rights: "©️ جميع الحقوق محفوظة - Novella 2026"
+    },
+    en: {
+        home: "Home", books: "Books", categories: "Categories", about: "About Us", contact: "Contact Us", login: "Login",
+        category_title: "Categories", all_books: "All Books", cultural: "Cultural Novels", mystery: "Mystery Novels",
+        fantasy: "Fantasy Novels", selfhelp: "Self Help", book_night: "📖 Heart of the Night", book_pulse: "📖 Heartbeats",
+        book_dark: "🔍 Dark Mystery", book_island: "🔍 Lost Island Secret", book_dreams: "✨ Kingdom of Dreams",
+        book_success: "📘 Road to Success", footer_rights: "©️ All Rights Reserved - Novella 2026"
+    }
+};
+
+window.onload = function() {
+    if (isDark) document.body.classList.add('dark');
+    document.getElementById('darkbtn').innerText = isDark ? '🌙' : '☀️';
+    applyTranslations();
+};
+
+function applyTranslations() {
+    const t = translations[currentLang];
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+    document.getElementById('langbtn').innerText = currentLang === 'ar' ? "🌐 EN" : "🌐 AR";
+    document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        if (t[key]) el.innerText = t[key];
+    });
+}
+
+function toggleLang() {
+    currentLang = currentLang === 'ar' ? 'en' : 'ar';
+    localStorage.setItem('novellaLang', currentLang);
+    applyTranslations();
+}
+
+function darkMode() {
+    isDark = !isDark;
+    document.body.classList.toggle('dark');
+    localStorage.setItem('novellaDark', isDark);
+    document.getElementById('darkbtn').innerText = isDark ? '🌙' : '☀️';
+}
+
+function filterBooks(event, category) {
+    document.querySelectorAll('.cat-buttons button').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    document.querySelectorAll('.book').forEach(book => {
+        book.style.display = (category === 'all' || book.classList.contains(category)) ? 'block' : 'none';
+    });
+}
+function goToCart() { window.location.href = "c.html"; }

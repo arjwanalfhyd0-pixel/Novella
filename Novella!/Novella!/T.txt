@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlTag">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novella | التصنيفات</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-wrap"><h1 class="logo">Novella</h1></div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="E.html" id="nav-home">الرئيسية</a></li>
+            <li><a href="K.html" id="nav-books">الكتب</a></li>
+            <li><a href="T.html" class="active" id="nav-cat">التصنيفات</a></li>
+            <li><a href="M.html" id="nav-about">من نحن</a></li>
+            <li><a href="W.html" id="nav-contact">تواصل معنا</a></li>
+            <li><a href="S.html" id="nav-login">تسجيل الدخول</a></li>
+        </ul>
+    </nav>
+    <div class="top-buttons">
+        <button id="darkbtn" onclick="darkMode()">☀️</button>
+        <button id="langbtn" onclick="toggleLang()">🌐 EN</button>
+        <button onclick="goToCart()">🛒</button>
+    </div>
+</header>
+
+<div class="categories-bg">
+    <section class="categories-box">
+        <h2 id="cat-title">التصنيفات</h2>
+        <div class="cat-buttons">
+            <button onclick="filterBooks(event, 'all')" class="active" id="btn-all">جميع الكتب</button>
+            <button onclick="filterBooks(event, 'romance')" id="btn-rom">روايات ثقافية</button>
+            <button onclick="filterBooks(event, 'mystery')" id="btn-mys">روايات غموض</button>
+            <button onclick="filterBooks(event, 'fantasy')" id="btn-fan">روايات خيال</button>
+            <button onclick="filterBooks(event, 'self-help')" id="btn-self">تطوير ذات</button>
+        </div>
+
+        <div class="books">
+            <div class="book romance" id="b1" onclick="location.href='K.html#book1'">📖 قلب الليل</div>
+            <div class="book romance" id="b4" onclick="location.href='K.html#book4'">📖 نبضات قلب</div>
+            <div class="book mystery" id="b2" onclick="location.href='K.html#book2'">🔍 الغموض المظلم</div>
+            <div class="book mystery" id="b5" onclick="location.href='K.html#book5'">🔍 سر الجزيرة المفقودة</div>
+            <div class="book fantasy" id="b3" onclick="location.href='K.html#book3'">✨ مملكة الأحلام</div>
+            <div class="book self-help" id="b6" onclick="location.href='K.html#book6'">📘 طريق النجاح</div>
+        </div>
+    </section>
+</div>
+
+<footer id="footer-text">©️ جميع الحقوق محفوظة - Novella 2026</footer>
+
+<script src="script3.js"></script>
+</body>
+</html>

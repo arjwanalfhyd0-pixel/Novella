@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlTag">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Novella | سلة المشتريات</title>
+    <link rel="stylesheet" href="style7.css">
+</head>
+<body id="bodyTag">
+
+<header>
+    <div class="logo-wrap">
+        <h1 class="logo">Novella</h1>
+    </div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="E.html" id="nav-home">الرئيسية</a></li>
+            <li><a href="K.html" id="nav-books">الكتب</a></li>
+            <li><a href="T.html" id="nav-cat">التصنيفات</a></li>
+            <li><a href="M.html" id="nav-about">من نحن</a></li>
+            <li><a href="W.html" id="nav-contact">تواصل معنا</a></li>
+            <li><a href="S.html" id="nav-login">تسجيل الدخول</a></li>
+        </ul>
+    </nav>
+    <div class="top-buttons">
+        <button id="darkbtn" onclick="darkMode()">☀️</button>
+        <button id="langbtn" onclick="toggleLang()">🌐 EN</button>
+        <button onclick="goToCart()">🛒</button>
+    </div>
+</header>
+
+<div class="page-bg">
+    <section class="page-box">
+        <h1 id="cart-title" class="cart-title">🛒 سلة المشتريات</h1>
+        
+        <div class="main-container">
+            <div id="cartItems" class="items-list">
+                </div>
+
+            <div class="summary-section">
+                <h3 id="totalPrice">الإجمالي: 0 ريال</h3>
+                <hr style="margin-bottom: 15px; border: 0.5px solid #eee;">
+                
+                <h4 id="payment-title">طريقة الدفع</h4>
+                <div class="payment-btns">
+                    <button onclick="pay('apple')" style="background: #000;"> Apple Pay</button>
+                    <button id="cash-btn" onclick="pay('cash')">💵 كاش عند الاستلام</button>
+                </div>
+                
+                <br>
+                <button class="back-home-btn" id="back-btn" onclick="window.location.href='E.html'">
+                    العودة للمتجر
+                </button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p class="footer-text" id="footer-text">©️ جميع الحقوق محفوظة - Novella</p>
+</footer>
+
+<script src="script7.js"></script>
+</body>
+</html>

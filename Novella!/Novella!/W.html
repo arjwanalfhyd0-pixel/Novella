@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlTag">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novella | تواصل معنا</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-wrap">
+        <h1 class="logo">Novella</h1>
+    </div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="E.html" class="nav-home">الرئيسية</a></li>
+            <li><a href="K.html" class="nav-books">الكتب</a></li>
+            <li><a href="T.html" class="nav-cat">التصنيفات</a></li>
+            <li><a href="M.html" class="nav-about">من نحن</a></li>
+            <li><a href="W.html" class="nav-contact active">تواصل معنا</a></li>
+            <li><a href="S.html" class="nav-login">تسجيل الدخول</a></li>
+        </ul>
+    </nav>
+    <div class="top-buttons">
+        <button id="darkbtn" onclick="darkMode()">☀️</button>
+        <button id="langbtn" onclick="toggleLang()">🌐 AR</button>
+        <button onclick="goToCart()">🛒</button>
+    </div>
+</header>
+
+<div class="contact-bg">
+    <div class="contact-box">
+        <h2 class="contact-title">تواصل معنا 📩</h2>
+        
+        <form class="contact-form">
+            <label class="contact-name-label">الاسم</label>
+            <input type="text" placeholder="اسمك" required>
+
+            <label class="contact-email-label">الإيميل</label>
+            <input type="email" placeholder="إيميلك" required>
+
+            <label class="contact-message-label">رسالتك</label>
+            <textarea placeholder="اكتب رسالتك" required></textarea>
+
+            <button type="submit" class="send-btn">إرسال</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p class="footer-text">©️ جميع الحقوق محفوظة - Novella</p>
+</footer>
+
+<script src="script5.js"></script>
+</body>
+</html>

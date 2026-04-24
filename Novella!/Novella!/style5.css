@@ -1,0 +1,128 @@
+/* ===================================================
+   1. التنسيق العام - حجم خط مريح للعين
+   =================================================== */
+* { 
+    margin: 0; padding: 0; box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
+}
+
+body { 
+    background-color: #f8f5f2; 
+    transition: 0.3s; 
+    direction: rtl; 
+    color: #3e2a1f; 
+    font-size: 16px; /* حجم الخط الأساسي */
+}
+
+/* ===================================================
+   2. الهيدر - أحجام واضحة (ليست صغيرة جداً)
+   =================================================== */
+header {
+    background-color: #5c3d2e; 
+    color: white;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 30px; 
+    position: sticky; top: 0; z-index: 1000;
+}
+
+.logo { 
+    font-size: 24px; /* حجم لوجو واضح */
+    font-weight: bold; 
+    color: white; 
+}
+
+nav ul { display: flex; list-style: none; gap: 15px; }
+
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    font-size: 16px; /* حجم روابط التنقل القياسي */
+    padding: 5px 10px; 
+    transition: 0.3s; 
+}
+
+nav a.active, nav a:hover { 
+    background: rgba(255,255,255,0.2); 
+    border-radius: 5px; 
+}
+
+/* أزرار الهيدر */
+.top-buttons button { 
+    background: white; border: none; padding: 8px 12px; 
+    border-radius: 6px; cursor: pointer; 
+    font-size: 14px; font-weight: bold; color: #5c3d2e; 
+}
+
+/* ===================================================
+   3. الصندوق الرئيسي (Layout 70%)
+   =================================================== */
+.contact-bg, .about-bg, .home-bg {
+    width: 100%; min-height: calc(100vh - 120px);
+    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url("R.jpg");
+    background-size: cover; background-position: center;
+    display: flex; justify-content: center; align-items: center; padding: 40px 20px;
+}
+
+.contact-box, .about-box, .welcome-box {
+    width: 70%; 
+    max-width: 550px; 
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center; 
+    backdrop-filter: blur(5px);
+}
+
+/* العناوين داخل الصناديق */
+.contact-title, .about-title, .hero-title { 
+    color: #5c3d2e; 
+    margin-bottom: 25px; 
+    font-size: 28px; /* عنوان بارز وواضح */
+}
+
+/* ===================================================
+   4. الفورم (Contact Form)
+   =================================================== */
+.contact-form { display: flex; flex-direction: column; text-align: right; gap: 5px; }
+
+.contact-form label { 
+    font-weight: bold; 
+    color: #5c3d2e; 
+    margin-top: 10px; 
+    font-size: 15px; 
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%; padding: 12px; margin: 8px 0; 
+    border-radius: 8px; border: 1px solid #ccc; 
+    font-size: 16px; /* حجم خط الكتابة داخل الحقول */
+}
+
+.send-btn {
+    width: 100%; padding: 14px; 
+    background: #8b5e3c; color: #fff;
+    border: none; border-radius: 8px; cursor: pointer; 
+    font-size: 18px; font-weight: bold; 
+    margin-top: 20px; transition: 0.3s;
+}
+
+.send-btn:hover { background: #5c3d2e; transform: translateY(-2px); }
+
+/* ===================================================
+   5. الفوتر والوضع الليلي
+   =================================================== */
+footer { 
+    background: #5c3d2e; color: white; 
+    text-align: center; padding: 15px; 
+    font-size: 14px; 
+}
+
+/* Dark Mode */
+body.dark { background-color: #2b1d17; color: #f5e9e2; }
+.dark header, .dark footer { background: #1a120e; }
+.dark .contact-box { background: rgba(43, 29, 23, 0.95); color: white; }
+.dark input, .dark textarea { background: #3a2a23; color: white; border: 1px solid #4a342a; }
+.dark .send-btn { background: #d9b28c; color: #1a120e; }

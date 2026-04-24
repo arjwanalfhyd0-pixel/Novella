@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlTag">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novella | من نحن</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-wrap">
+        <h1 class="logo">Novella</h1>
+    </div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="E.html" class="nav-home" data-translate="home">الرئيسية</a></li>
+            <li><a href="K.html" class="nav-books" data-translate="books">الكتب</a></li>
+            <li><a href="T.html" class="nav-cat" data-translate="categories">التصنيفات</a></li>
+            <li><a href="M.html" class="nav-about active" data-translate="about">من نحن</a></li>
+            <li><a href="W.html" class="nav-contact" data-translate="contact">تواصل معنا</a></li>
+            <li><a href="S.html" class="nav-login" data-translate="login">تسجيل الدخول</a></li>
+        </ul>
+    </nav>
+    <div class="top-buttons">
+        <button id="darkbtn" onclick="darkMode()">☀️</button>
+        <button id="langbtn" onclick="toggleLang()">🌐 EN</button>
+        <button onclick="goToCart()">🛒</button>
+    </div>
+</header>
+
+<div class="about-bg">
+    <section class="about-box">
+        <h2 class="about-title" data-translate="about_title">فكرة المشروع</h2>
+        <p class="about-desc" data-translate="about_p1">نوفيلا هي مكتبة رقمية توفر مجموعة متنوعة من الكتب في مختلف المجالات، لتمنح القارئ تجربة سهلة وممتعة في الوصول إلى المعرفة.</p>
+
+        <h2 class="about-goal-title" data-translate="goal_title">هدف المكتبة</h2>
+        <p data-translate="goal_p1">نسعى إلى نشر ثقافة القراءة، وتسهيل الوصول إلى الكتب، وتشجيع التعلم المستمر بطريقة حديثة وسريعة.</p>
+
+        <h2 class="about-who-title" data-translate="who_title">من نحن</h2>
+        <p data-translate="who_p1">نحن فريق شغوف بالكتب والمعرفة، نعمل على تقديم مكتبة رقمية تجمع بين البساطة والتنوع لتكون وجهة لكل قارئ.</p>
+
+        <button onclick="showMessage()" class="about-explore-btn" data-translate="explore_btn">استكشف معنا</button>
+    </section>
+</div>
+
+<footer>
+    <p class="footer-text">©️ جميع الحقوق محفوظة - Novella</p>
+</footer>
+
+<script src="script4.js"></script>
+</body>
+</html>
